@@ -2,7 +2,7 @@
 
 Code, event logs, and analysis scripts for
 
-> Junbo Jacob Lian. *When Do Rankings by Evaluations and by Time Agree? A Cost Model for Benchmarking Metaheuristics.* arXiv:2509.08986, 2026.
+> Junbo Jacob Lian, et al. *When Do Rankings by Evaluations and by Time Agree? A Cost Model for Benchmarking Metaheuristics.* arXiv:2509.08986, 2026.
 
 Metaheuristics are usually compared at equal numbers of function evaluations. This leaves out the time an algorithm spends between evaluations. The study measures that time inside the runs and models the wall-clock time of a trial as algorithm time plus evaluation time. When every evaluation costs c seconds, the expected running time to a target is O + cN, where N is the expected running time in evaluations and O the expected algorithm time. The pairs (N, O) give the ranking of the algorithms at every evaluation cost, a break-even cost for every pair of algorithms, and the set of algorithms that are fastest at some cost.
 

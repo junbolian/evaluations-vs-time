@@ -130,7 +130,7 @@ Every trial writes one CSV file with the columns `alg,fun,dim,inst,kind,tidx,res
 ```bibtex
 @misc{Lian2025EvaluationsTime,
   title         = {When Do Rankings by Evaluations and by Time Agree? {A} Cost Model for Benchmarking Metaheuristics},
-  author        = {Lian, Junbo Jacob},
+  author        = {Lian, Junbo Jacob, Yujun Zhang, Rui Zhong, Huiling Chen},
   year          = {2025},
   eprint        = {2509.08986},
   archivePrefix = {arXiv},

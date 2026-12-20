@@ -2,7 +2,7 @@
 
 Code, event logs, and analysis scripts for
 
-> Junbo Jacob Lian, et al. *When Do Rankings by Evaluations and by Time Agree? A Cost Model for Benchmarking Metaheuristics.* arXiv:2509.08986, 2026.
+> Junbo Jacob Lian, Yujun Zhang, and Rui Zhong. *When Do Rankings by Evaluations and by Time Agree? A Cost Model for Benchmarking Metaheuristics.* arXiv:2509.08986, 2026.
 
 Metaheuristics are usually compared at equal numbers of function evaluations. This leaves out the time an algorithm spends between evaluations. The study measures that time inside the runs and models the wall-clock time of a trial as algorithm time plus evaluation time. When every evaluation costs c seconds, the expected running time to a target is O + cN, where N is the expected running time in evaluations and O the expected algorithm time. The pairs (N, O) give the ranking of the algorithms at every evaluation cost, a break-even cost for every pair of algorithms, and the set of algorithms that are fastest at some cost.
 
@@ -49,9 +49,9 @@ On first use, the script unpacks `data/logs_machine1.tar.gz` and `data/logs_mach
 | `ext_kappa.csv`, `ext_transfer.csv`, `ext_same_paths.csv` | ratios between machines and between compiler levels, and agreement of rankings across them (Section 4.4) |
 | `ext_python_libraries.csv`, `ext_python_rankings.csv`, `ext_python_evaluations_check.csv` | Python implementations (Table 4) |
 | `table_noise_and_validation.csv`, `workload_algorithm_time_ratio.csv`, `ext_noise_machine2.csv` | timing noise and test of the cost model (Table 5) |
-| `table_break_even_pairs.csv`, `ext_break_even_pairs.csv` | break-even costs and reversals for every pair of algorithms (Table 6) |
+| `table_break_even_pairs.csv`, `ext_break_even_pairs.csv` | break-even costs and reversals for every pair of algorithms (Table C.1) |
 | `ext_efficient_sets.csv`, `ext_efficient_set_sizes.csv` | algorithms that are fastest at some evaluation cost |
-| `table_runs_per_trial.csv` | runs started per trial (Table 7) |
+| `table_runs_per_trial.csv` | runs started per trial (Table C.2) |
 | `ext_time_budget_sensitivity.csv` | targets reached with half and a fifth of the time budget |
 | `ert_N_O.csv` | N and O for every single-objective algorithm, dimension, function, and target on machine 1 |
 | `statistics.json`, `statistics_extended.json` | the other numbers quoted in the text |
@@ -130,7 +130,7 @@ Every trial writes one CSV file with the columns `alg,fun,dim,inst,kind,tidx,res
 ```bibtex
 @misc{Lian2025EvaluationsTime,
   title         = {When Do Rankings by Evaluations and by Time Agree? {A} Cost Model for Benchmarking Metaheuristics},
-  author        = {Lian, Junbo Jacob, Yujun Zhang, Rui Zhong, Huiling Chen},
+  author        = {Lian, Junbo Jacob and Zhang, Yujun and Zhong, Rui},
   year          = {2025},
   eprint        = {2509.08986},
   archivePrefix = {arXiv},

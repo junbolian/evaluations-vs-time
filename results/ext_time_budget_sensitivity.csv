@@ -1,0 +1,16 @@
+data,dim,T_fraction,pso,de,lshade,cmaes,sde,order,nsga2,moead,smsemoa
+bbob_machine1,5,0.2,59.5,83.9,85.2,81.2,75.2,lshade > de > cmaes > sde > pso,,,
+bbob_machine1,5,0.5,67.5,87.9,86.8,85.5,81.5,de > lshade > cmaes > sde > pso,,,
+bbob_machine1,5,1.0,70.5,89.2,87.6,87.6,84.3,de > lshade > cmaes > sde > pso,,,
+bbob_machine1,10,0.2,41.0,65.4,74.8,70.6,43.7,lshade > cmaes > de > sde > pso,,,
+bbob_machine1,10,0.5,46.5,68.6,79.3,75.7,56.8,lshade > cmaes > de > sde > pso,,,
+bbob_machine1,10,1.0,50.2,69.0,80.5,77.5,61.3,lshade > cmaes > de > sde > pso,,,
+bbob_machine1,20,0.2,30.8,28.8,57.1,62.5,10.8,cmaes > lshade > pso > de > sde,,,
+bbob_machine1,20,0.5,34.9,42.5,70.0,67.2,19.5,lshade > cmaes > de > pso > sde,,,
+bbob_machine1,20,1.0,38.3,48.6,73.1,70.1,30.7,lshade > cmaes > de > pso > sde,,,
+biobj_machine1,5,0.2,,,,,,nsga2 > smsemoa > moead,39.0,28.2,35.4
+biobj_machine1,5,0.5,,,,,,nsga2 > smsemoa > moead,41.8,30.3,40.6
+biobj_machine1,5,1.0,,,,,,smsemoa > nsga2 > moead,43.5,32.0,43.6
+biobj_machine1,10,0.2,,,,,,nsga2 > smsemoa > moead,33.6,22.7,29.7
+biobj_machine1,10,0.5,,,,,,nsga2 > smsemoa > moead,36.2,24.8,34.5
+biobj_machine1,10,1.0,,,,,,smsemoa > nsga2 > moead,37.5,26.2,37.5
